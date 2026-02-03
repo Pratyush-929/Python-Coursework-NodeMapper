@@ -1,0 +1,6 @@
+=== PORT SCAN RESULTS ===
+
+=== DNS ENUMERATION ===
+[-] Target is an IP address. Skipping DNS scan.
+
+=== WEB DIRECTORY ENUMERATION ===
